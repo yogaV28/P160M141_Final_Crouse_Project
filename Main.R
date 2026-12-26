@@ -18,12 +18,12 @@ y_col     <- "DE_load_actual_entsoe_transparency"
 x_col     <- "DE_wind_generation_actual"
 use_x     <- TRUE
 s         <- 24
-n_use     <- 24*7*10            # NULL = all data
+n_use     <- 24*7*10           
 break_t   <- NULL
 test_h    <- 7*s                # 168 h
 H_final   <- 3*s                # 72 h
-n_orig    <- 6                  # rolling origins (Step 10)
-lam_fixed <- NULL               # NULL = estimate in [0,1]; 1 = no transform
+n_orig    <- 6                  
+lam_fixed <- NULL              
 ## ----------------------------------------
 
 ## ---------------- DATA PREPROCESSING ----------------
